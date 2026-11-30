@@ -2,3 +2,5 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?insecure=1&sni=https://t.me/o
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vpn-tw-002.fastervpn.world#%E4%B8%AD%E5%9C%8B%E8%87%BA%E7%81%A3%E4%B8%A8yoyapai.com
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#
 hysteria2://fanvpn.net@fanvpn.634570.xyz:34567?sni=fanvpn.634570.xyz&insecure=1#US-Los%20Angeles-7149139-agex
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#@VPsave
+hysteria2://z%2FyIxn3sBV03PkAxbnX8rg==@137.131.177.121:20000?mport=20000-30000&obfs=salamander&obfs-password=z%2FyIxn3sBV03PkAxbnX8rg%3D%3D&sni=hy2-br.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A7%F0%9F%87%B7%20BR%20%7C%20HYSTERIA2%20%7C%201861
