@@ -1,4 +1,5 @@
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?insecure=1&sni=https://t.me/oneclickvpnkeys#üêô67@oneclickvpnkeys
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vpn-tw-002.fastervpn.world#%E4%B8%AD%E5%9C%8B%E8%87%BA%E7%81%A3%E4%B8%A8yoyapai.com
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#
-hysteria2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?insecure=1&sni=sky1.tw.fastline0927.com#%E5%8F%B0%E6%B9%BE4%7C%40ripaojiedian
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?headerType=none&encryption=none&sni=dc1.evilnet.lat#@OutlineReleasedKey
+hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443/?sni=docs.blog-forme.ru#%F0%9F%95%B9%EF%B8%8F31@oneclickvpnkeys
