@@ -11,10 +11,7 @@ hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?sni=www.bing.
 hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443/?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=sni-here.com#üîí46@oneclickvpnkeys
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?allowInsecure=1&sni=css.rbxcdn.com&upmbps=10&insecure=1&type=tcp&downmbps=50&nonce=e98RZ2Wn&_t=227da4f0#
 hy2://HowdyHysteria2023w0W@51.15.19.206:8443?obfs=salamander&obfs-password=HysteriaHowdy&insecure=1&sni=vkvd127.mycdn.me#🔒
-hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=bing.com#%F0%9F%87%B0%F0%9F%87%B7KR_2%7C4.2MB/s
 hysteria2://0a66dfee-7f0c-4a19-b2de-ba632facc32e@de.jichang.pp.ua:56726?sni=www.cloudflare.com&insecure=1#DE-Frankfurt%20am%20Main-h-11472810-xxqq
-hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#@V2ray_Collector
-hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@sync.lvregina.top:34433?sni=sync.lvregina.top&insecure=1#@OutlineReleasedKey
-hysteria2://oRT6wKtkiqrLf3etixpsmae05bIjSIFD@212.87.203.215:612?sni=www.apple.com&insecure=1#PL-Warsaw-h-574935-ltia
-hysteria2://oRT6wKtkiqrLf3etixpsmae05bIjSIFD@212.87.203.215:627?sni=www.apple.com&insecure=1#DE-Frankfurt%20am%20Main-22925313-iuwz
-hysteria2://4ac6c633-1553-48cd-8638-58ffbb73cb3b@a6.mhlnf.cn:43751?sni=www.bing.com&insecure=1#JP-Tokyo-1467220-iuzu
+hysteria2://t2lvBYjIC4MotWkAiOwURbQKd25rtE3O@hhhhh.apruxdomain.lol:443/?obfs=salamander&obfs-password=qtcRpbf5MPDoZwa2cjpDv5c3&sni=hhhhh.apruxdomain.lol#🇩🇪244381
+hysteria2://745730b96ea05a2a93b3841b@jcloud.yunshell.de5.net:443?sni=jcloud.yunshell.de5.net&insecure=1#ES-C%C3%A1rtama-h-24399-uygu
+hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20HYSTERIA2%20%7C%203073
