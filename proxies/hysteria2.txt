@@ -1,4 +1,1 @@
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vpn-tw-002.fastervpn.world#%E4%B8%AD%E5%9C%8B%E8%87%BA%E7%81%A3%E4%B8%A8yoyapai.com
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#
-hysteria2://nOHezw6rOD0TP_oLHsSJaw@203.231.242.24:38443?sni=www.bing.com&insecure=1#KR-Seoul-h-32312422-hxao
-hysteria2://IanHy2SecPassword2026@172.245.247.44:443?sni=3xui.294050.xyz#US-Buffalo-h-22452474-hhaa
+hysteria2://Gp_3f5799b6cc30da706bc4d9e4@80.47.65.180:8444?sni=www.bing.com&insecure=1#JP-Tokyo-h-476518-mrud
