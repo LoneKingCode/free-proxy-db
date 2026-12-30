@@ -1,1 +1,0 @@
-hysteria2://Gp_3f5799b6cc30da706bc4d9e4@80.47.65.180:8444?sni=www.bing.com&insecure=1#JP-Tokyo-h-476518-mrud
