@@ -1,1 +1,4 @@
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vpn-tw-002.fastervpn.world#%E4%B8%AD%E5%9C%8B%E8%87%BA%E7%81%A3%E4%B8%A8yoyapai.com
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#
+hysteria2://tokyo01.ccdcc33ab58b229e@tokyo.ai133.dpdns.org:443?sni=tokyo.ai133.dpdns.org&obfs=salamander&obfs-password=fc5299ee7a2b811645e50475662be312#JP-Tokyo-h-17971-qqxx
+hysteria2://tpzxaho1n5mupwef@13.196.35.44:49307?sni=3x-iu2.huanghaha.ccwu.cc&obfs=salamander&obfs-password=44pj46y61b51vh47&insecure=1#JP-Tokyo-h-196354-qacx
